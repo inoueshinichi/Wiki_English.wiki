@@ -8,6 +8,12 @@
 ### The full end of the term
 + 任期満了
 
+### Powers of attorney
++ 委任状
+
+### Administrative proceedings
++ 行政手続き
+
 ### The rights stemming from the aforementationed patent applications
 + 前述の特許出願に基づく権利
 
@@ -40,6 +46,22 @@
 
 ### Deem advisable
 + 賢明だと思います
+
+### In conflict herewith
++ 本契約と矛盾する
+
+### Intellectual property
++ 知的財産
+
+### Law firm
++ 法律事務所
+
+### Legal interest
++ 法的利益
+
+### With respect to
++ ~に関して
+
 
 ## 単語
 | 単語 | 日本語訳 |
@@ -75,3 +97,17 @@
 | purpose | 目的 |
 | legal | 法律 |
 | judicial | 司法 |
+| affidavits | 宣誓(せんせい)供述書 |
+| successors | 後継者 |
+| lawful | 合法的な |
+| renewals | 更新 |
+| assignments | 割当 |
+| oaths | 誓い |
+| declarations | 宣言 |
+| depositions | 積み上げた功績(堆積物) |
+| warrant | ~を保証する |
+| unencumbered | 邪魔を取り除いた(純粋な) |
+| instruments | 法律文書(楽器) |
+| attorneys | 弁護士 |
+| counsel | 顧問 |
+
