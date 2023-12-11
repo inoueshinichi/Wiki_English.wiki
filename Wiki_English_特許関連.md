@@ -17,6 +17,9 @@
 ### The rights stemming from the aforementationed patent applications
 + 前述の特許出願に基づく権利
 
+### Stemming from
++ ~から生じる
+
 ### For the sole use and benefit of assignee
 + 譲渡人の単独使用と利益のために
 
@@ -67,6 +70,7 @@
 | 単語 | 日本語訳 |
 | :-- | :-- |
 | applications | 出願 |
+| stem | 幹(創る) = trunk |
 | hereby | これより |
 | acknowledge | ~を認める |
 | punishable | 罰せられる |
