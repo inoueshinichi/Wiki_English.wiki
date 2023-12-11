@@ -5,6 +5,9 @@
 ### The Paris Convention for the Protection of Industrial Property
 + 工業所有権の保護に関するパリ条約
 
+### The full end of the term
++ 任期満了
+
 ### The rights stemming from the aforementationed patent applications
 + 前述の特許出願に基づく権利
 
@@ -32,6 +35,12 @@
 ### Letters patent
 + 特許状
 
+### To sue for
++ 訴訟を起こす
+
+### Deem advisable
++ 賢明だと思います
+
 ## 単語
 | 単語 | 日本語訳 |
 | :-- | :-- |
@@ -44,4 +53,25 @@
 | undersigned | 署名済みの |
 | singly | 一人で |
 | collectively | 集合的に |
-| 
+| thereof | その |
+| divisions | 部門 |
+| continuations | 継続 |
+| reissues | 再発行 |
+| further | 更に(遠く) |
+| claim | 請求 |
+| infringement | 侵害 |
+| assignor | 譲渡人 |
+| assignee | 譲受人 |
+| damages | 損害賠償 |
+| royalties | 使用料 |
+| collect | 徴収する |
+| obligation | 義務 |
+| interference | 干渉 |
+| reexamination | 再検査 |
+| opposition | 反対 |
+| review | レビュー |
+| revocation | 失効 |
+| extension | 拡大 |
+| purpose | 目的 |
+| legal | 法律 |
+| judicial | 司法 |
