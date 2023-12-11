@@ -66,6 +66,7 @@
 ## 単語
 | 単語 | 日本語訳 |
 | :-- | :-- |
+| applications | 出願 |
 | hereby | これより |
 | acknowledge | ~を認める |
 | punishable | 罰せられる |
